@@ -1,5 +1,14 @@
 # Changelog
 
-## 2026-07-12
+## 1.0.1 - 2026-07-12
+
+- Clarified that visual-equivalence classes are evaluation results, not service guarantees.
+- Aligned the privacy summary with the current paid-document, opt-in, third-party processing, location, access, retention, and deletion terms.
+- Replaced the unlimited-revision statement with the current objective-correction and refund-policy boundaries.
+- Expanded certificate fields, certifying responsibility, authority profiles, and online-verification boundaries.
+- Added official-source and scope information for USCIS and UK visitor-visa supporting documents.
+- Added repository privacy guidance and basic documentation governance files.
+
+## 1.0.0 - 2026-07-12
 
 - Published the initial public documentation set for certificate fields, quality controls, acceptance checks, revisions, and privacy boundaries.
