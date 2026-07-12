@@ -8,7 +8,7 @@ CertOf provides certified translation for immigration, education, legal, and off
 
 ## Document Status
 
-- Documentation version: 1.0.1
+- Documentation version: 1.0.2
 - Initial publication: 2026-07-12
 - Last reviewed: 2026-07-12
 - Status: Public summary

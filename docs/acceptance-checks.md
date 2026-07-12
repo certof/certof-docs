@@ -16,7 +16,7 @@ The practical question is therefore generally whether the translation and certif
 
 Before submission, check that the package contains:
 
-1. A complete English translation of all relevant visible content.
+1. A complete English translation of all visible content, including seals, stamps, handwritten notes, marginal text, and annotations, with appropriate descriptions for non-text elements.
 2. A Certificate of Translation Accuracy associated with the document.
 3. Clear identification of the source document and language pair.
 4. Consistent names, dates, numbers, and document references.
@@ -42,4 +42,4 @@ EOIR immigration courts, the U.S. Department of State, consulates, schools, cred
 
 ## No Acceptance Guarantee by Assumption
 
-No certified translation provider can determine an authority's final decision on an immigration filing, court matter, credential evaluation, or other application. CertOf's role is to provide the translation package and support corrections when a translation-related issue is identified.
+CertOf cannot determine or guarantee a receiving authority's final decision on an immigration filing, court matter, credential evaluation, or other application. CertOf's role is to provide the translation package and support corrections when a translation-related issue is identified.

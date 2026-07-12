@@ -6,7 +6,7 @@ CertOf uses an AI-first, human-reviewed workflow. The purpose is not merely spee
 
 The workflow begins with document recognition and layout understanding, then translates the document while preserving the relationship between the source content and the delivered translation. Quality checks evaluate completeness, names, dates, numbers, visible document elements, and certificate-package consistency.
 
-When appropriate, the workflow uses independent evaluations and external-reference checks to resolve factual, terminology, or document-context questions. These controls support review; they do not replace a receiving authority's requirements.
+When appropriate, the workflow uses independent evaluations and external-reference checks to interpret terminology, abbreviations, institution names, and document context. External references are not used to correct, replace, or silently alter factual content appearing in the source document. Source inconsistencies or suspected errors are preserved, annotated, or escalated for review. These controls do not replace a receiving authority's requirements.
 
 | Stage | Primary checks | Automated processing | Human involvement |
 | --- | --- | --- | --- |

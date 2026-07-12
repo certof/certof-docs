@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.2 - 2026-07-12
+
+- Clarified that external references cannot replace or silently alter facts in a source document.
+- Tightened the USCIS completeness checklist and limited acceptance statements to CertOf's own role.
+- Replaced general verification claims with the capabilities and limitations of the current verification flow.
+- Added privacy-safe issue forms for documentation errors and official authority-source updates.
+
 ## 1.0.1 - 2026-07-12
 
 - Clarified that visual-equivalence classes are evaluation results, not service guarantees.

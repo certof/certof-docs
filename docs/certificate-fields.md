@@ -19,7 +19,7 @@ A CertOf certificate is designed to identify and connect the translation package
 
 ## Responsibility
 
-The certificate is issued by CertOf as the provider of the translation package. A named authorized representative signs on behalf of CertOf and certifies that the attached translation was performed by a professional translator competent in the language pair and is complete and accurate to the best of the representative's knowledge and professional judgment.
+CertOf is a brand operated by Beijing Echang Technology Co., Ltd., the operating entity identified in the current [Terms of Service](https://certof.com/terms-of-service/). The certificate is issued under the CertOf brand as part of the translation package. A named authorized representative signs on behalf of CertOf and certifies that the attached translation was performed by a professional translator competent in the language pair and is complete and accurate to the best of the representative's knowledge and professional judgment.
 
 The certifying representative is the identifiable person who signs the certificate on behalf of CertOf. The representative is not necessarily the individual translator who produced the initial translation. The certificate does not claim that a government agency pre-approved CertOf, the source document, or the underlying filing.
 
