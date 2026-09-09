@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3 - 2026-09-09
+
+- Updated the privacy summary to describe Oracle Cloud service infrastructure and project-necessary authorized access without location-specific statements.
+- Retained third-party processing, training, retention, and deletion information.
+
 ## 1.0.2 - 2026-07-12
 
 - Clarified that external references cannot replace or silently alter facts in a source document.

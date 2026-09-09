@@ -4,7 +4,7 @@ This page summarizes high-impact data-handling points. The current [CertOf Priva
 
 ## Service Processing
 
-CertOf collects uploaded documents, images, text, instructions, and related information to provide translation, recognition, formatting, quality checking, delivery, verification, and support. AI-assisted processing can require transmitting document content to third-party infrastructure, AI, and technology providers in multiple countries or regions.
+CertOf collects uploaded documents, images, text, instructions, and related information to provide translation, recognition, formatting, quality checking, delivery, verification, and support. AI-assisted processing can require transmitting document content to third-party infrastructure, AI, and technology providers.
 
 ## Model Training and Improvement
 
@@ -14,9 +14,9 @@ CertOf collects uploaded documents, images, text, instructions, and related info
 
 The Privacy Policy, rather than this summary, governs previews and other unpaid submissions.
 
-## Locations and Human Access
+## Cloud Infrastructure and Authorized Access
 
-Service infrastructure is located primarily in the United States and Singapore. Authorized personnel can access certain information remotely from other locations, including mainland China, on a need-to-know basis for operational, administrative, security, quality, and support purposes. The Privacy Policy describes access controls and the types of information that may be available.
+CertOf's web and application services run on Oracle Cloud infrastructure. Authorized personnel are granted access only to the files and related information needed to complete a customer's project and provide associated support. The Privacy Policy describes access controls.
 
 ## Retention, Deletion, and Verification
 
